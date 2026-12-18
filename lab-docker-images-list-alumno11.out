@@ -1,0 +1,8 @@
+[0m[0K                                                            [0;30;90;46;106mi[0m [0;36;96mInfo → [0m [0;30;46;106m U [0m In Us[0Ke
+[0;1mIMAGE[0m                           [0;1mID[0m             [0;1mDISK USAGE[0m   [0;1mCONTENT SIZE[0m   [0;1mEXTR[0KA
+[0;34;94mbiocontainers/blast:v2.2.31_cv2[0m[0K
+                                238717ec6983       2.99GB          831MB   [0;30;46;106m U [0m[0K
+[0;34;94mdocker/getting-started:latest[0m   d79336f4812b       73.9MB         21.4MB[0K
+[0;34;94mhello-world:latest[0m              8c1bdbe92e92       25.9kB         9.49kB[0K
+[0;34;94mubuntu:latest[0m                   a8417def3fc3        163MB         45.9MB   [0;30;46;106m U [0m[0K
+[0K
